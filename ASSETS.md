@@ -15,7 +15,7 @@ Every repository has its own `LICENSE` file. The license covers the source code 
 ## 2. Fonts
 
 - **IranYekan is a commercial font and is not redistributed.** No Mahamir repository stores IranYekan or any other licensed font binary (`.woff`, `.woff2`, `.ttf`, `.otf`, `.eot`).
-- Our websites load IranYekan from their own server under the font license they hold. Open-source CSS asks for the site font first and falls back to **Vazirmatn**, then **Tahoma**.
+- Our websites load IranYekan from their own server under the font license they hold. Open-source plugins and CSS never bundle font files; they use the site's loaded font and otherwise fall back to the system font.
 - Before adding any font or third-party asset: confirm that its license allows redistribution, copy the license text to `NOTICE` or `NOTICES`, and keep the original copyright notice.
 - Third-party components already listed in the `NOTICE` files of MahaKey (TinyASR, Silero VAD, Rust, Kotlin, Android components) keep their own licenses.
 
@@ -52,7 +52,7 @@ If you believe a file in a Mahamir repository contains content that should not b
 ## خلاصهٔ فارسی
 
 - **مجوز کد:** افزونه‌های وردپرس (مهالاگین و مهامیر ترجمه) با GPL-2.0-or-later؛ ابزارهای دسکتاپ و بقیهٔ مخزن‌ها Apache-2.0 هستند. فایل `LICENSE` هر مخزن معیار است.
-- **فونت‌ها:** فونت ایران‌یکان تجاری است و در هیچ مخزنی قرار ندارد. سایت‌ها آن را از سرور خودشان بارگذاری می‌کنند و CSS پروژه‌ها از فونت سایت با جایگزین Vazirmatn و Tahoma استفاده می‌کند. پیش از افزودن هر فونت یا دارایی دیگر، مجوز توزیع آن را در `NOTICE` ثبت کنید.
+- **فونت‌ها:** فونت ایران‌یکان تجاری است و در هیچ مخزنی قرار ندارد. سایت‌ها آن را از سرور خودشان بارگذاری می‌کنند؛ پروژه‌های متن‌باز فایل فونت را همراه ندارند و از فونت سایت (یا فونت پیش‌فرض سیستم) استفاده می‌کنند. پیش از افزودن هر فونت یا دارایی دیگر، مجوز توزیع آن را در `NOTICE` ثبت کنید.
 - **برند:** نام و لوگوی مهامیر دارایی برند است و مشمول مجوز کد نیست. کپی‌های تغییر‌یافته باید لوگو و نام را عوض کنند. ثبت علامت تجاری در جریان است؛ از ® استفاده نمی‌کنیم.
 - **استاندارد امضای انتشارها:** هر انتشار از کامیت تگ‌شده و با اسکریپت `tools/` ساخته می‌شود و فایل `SHA256SUMS.txt` دارد. اگر امضای دیجیتال لازم باشد، امضای جداگانه (`.asc`) روی فایل ZIP و `SHA256SUMS.txt` ساخته می‌شود و کلید عمومی و اثر انگشت آن پیش از انتشار در پوشهٔ `keys/` همین مخزن و در همین صفحه ثبت می‌شود. تگ منتشرشده جابه‌جا نمی‌شود و فایل انتشار جایگزین نمی‌شود.
 - **عمومی و خصوصی:** فقط کارهای قابل‌استفادهٔ غیرمشتری منتشر می‌شود. کارهای اختصاصی سایت مهامیر، پروژه‌های شخصی و داده‌های پژوهشی منتشر نمی‌شوند. هیچ کلید، توکن، کوکی، اطلاعات مشتری یا پایگاه داده‌ای در مخزن‌ها نیست.
