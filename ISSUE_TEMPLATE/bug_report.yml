@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Check the project README and existing issues first.
+        You can write in English or Persian (فارسی).
+        Never paste API keys, tokens, personal data or private content.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "e.g. v1.2.0 / preview-1 / commit hash"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g. WordPress 7.2, PHP 8.4 / Windows 11 x64 / Android 15"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ... 2. ... 3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots (optional)
+      description: Remove personal data, secrets and private content before attaching.

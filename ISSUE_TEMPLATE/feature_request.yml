@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Keep the project's privacy rules in mind: the core of offline tools stays offline, and no tracking or hidden network calls are added.
+        You can write in English or Persian (فارسی).

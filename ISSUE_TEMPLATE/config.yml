@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/mahamir-agency/.github/security/advisories/new
+    about: Please report security issues privately, not as public issues. See SECURITY.md.
+  - name: Website and contact
+    url: https://mahamir.com
+    about: Business inquiries and general information about Mahamir Agency.
