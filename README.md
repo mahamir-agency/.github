@@ -6,6 +6,7 @@ This public `.github` repository holds the default community health files used f
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to report issues and open pull requests
 - [SECURITY.md](SECURITY.md) — private vulnerability reporting and secret rules
 - [SUPPORT.md](SUPPORT.md) — where to get help
+- [ASSETS.md](ASSETS.md) — code licenses, font rules (IranYekan is not redistributed), brand assets and the release signature standard (English and Persian)
 - [ISSUE_TEMPLATE/](ISSUE_TEMPLATE/) — default bug report and feature request forms
 - [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) — default pull request checklist
 
